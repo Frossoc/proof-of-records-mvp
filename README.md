@@ -1,4 +1,8 @@
-# Proof of Records — MVP Demo
+# Proof of Records
+
+### A Biosphere infrastructure module built on IOTA
+
+## MVP Demo
 
 Turn spreadsheets into canonical JSON proofs with deterministic SHA-256 hashes and verifiable on-chain anchoring.
 
