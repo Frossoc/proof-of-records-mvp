@@ -8,7 +8,9 @@ Turn spreadsheets into canonical JSON proofs with deterministic SHA-256 hashes a
 
 This MVP demonstrates the full flow:
 
+
 Excel → Upload → Generate Proof → Verify → On-chain Anchor → Explorer Verification
+The proof object is created via an IOTA Move smart contract and produces a verifiable on-chain object ID and transaction digest.
 
 ---
 
@@ -96,12 +98,13 @@ On-chain transaction confirmation in IOTA Explorer (testnet).
 - On-chain reference anchoring  
 - Explorer verification via transaction digest  
 - Separation between proof generation and proof validation  
+- IOTA Move smart contract-based proof object creation  
 
 ---
 
 ## Status
 
-MVP version — demonstration build for hackathon submission.
+Functional MVP — deterministic proof generation and on-chain anchoring fully operational (IOTA testnet).
 
 Further improvements planned:
 - Improved UI contrast
